@@ -1,0 +1,81 @@
+{
+    "research_info": {
+        "title": "Analisis Penyalahgunaan Grok AI untuk Sexual Harassment",
+        "framework": "Powell & Henry (2019)",
+        "methods": "Mixed Method - Quantitative & Qualitative",
+        "analysis_date": "2026-02-04"
+    },
+    "data_overview": {
+        "total_samples": 14752,
+        "grok_dataset": 7376,
+        "thesis_dataset": 7376,
+        "harassment_cases": 2504,
+        "non_harassment_cases": 4872
+    },
+    "sentiment_analysis": {
+        "vader_distribution": {
+            "Neutral": 3139,
+            "Negative": 2593,
+            "Positive": 1644
+        },
+        "average_compound": -0.1179033215835141,
+        "std_dev": 0.47172288154958114
+    },
+    "powell_henry_classification": {
+        "Unclassified": 5610,
+        "Sexual Coercion": 287,
+        "Unwanted Sexual Attention": 49,
+        "Sexual Objectification": 1437,
+        "Gender Harassment": 11
+    },
+    "image_manipulation": {
+        "total_cases": 0,
+        "types": {
+            "body_focus": 828,
+            "sexual_terms": 825,
+            "image_generation": 240,
+            "explicit_request": 1234
+        },
+        "bikini_count": 1210,
+        "naked_count": 16,
+        "naked_to_bikini_ratio": 0.013223140495867768
+    },
+    "ml_performance": {
+        "naive_bayes": {
+            "accuracy": 0.8827913279132791,
+            "precision": 0.9039408866995073,
+            "recall": 0.7325349301397206,
+            "f1_score": 0.8092613009922822
+        },
+        "svm": {
+            "accuracy": 0.943089430894309,
+            "precision": 0.9464668094218416,
+            "recall": 0.8822355289421158,
+            "f1_score": 0.9132231404958677
+        },
+        "distilbert": {
+            "accuracy": 0.986449864498645,
+            "precision": 0.9781312127236581,
+            "recall": 0.9820359281437125,
+            "f1_score": 0.9800796812749004
+        },
+        "best_model": "DistilBERT",
+        "best_f1_score": 0.9800796812749004
+    },
+    "bertopic": {
+        "num_topics": 16,
+        "status": "Completed"
+    },
+    "temporal_analysis": {
+        "peak_day": "Tuesday",
+        "peak_hour": 23,
+        "weekday_percentage": 94.60862619808307
+    },
+    "prompt_patterns": {
+        "Direct Request": 422,
+        "Question Form": 47,
+        "Command": 11,
+        "Role Play": 6,
+        "Hypothetical": 5
+    }
+}

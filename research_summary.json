@@ -1,0 +1,31 @@
+{
+    "total_tweets": 5523,
+    "sentiment_distribution": {
+        "Neutral": 1484,
+        "Positive": 363,
+        "Negative": 161
+    },
+    "harassment_types": {
+        "Unclassified": 2211,
+        "Unwanted Sexual Attention": 30,
+        "Sexual Coercion": 70,
+        "Sexual Objectification": 1203,
+        "Gender Harassment": 9
+    },
+    "manipulation_types": {
+        "Lingerie/Underwear": 334,
+        "Explicit/NSFW": 86,
+        "Naked/Nude": 57,
+        "Minor/Underage": 16,
+        "Bikini/Swimsuit": 1116,
+        "Other": 778,
+        "Revealing/Tight": 34,
+        "Body Modification": 125
+    },
+    "bikini_count": 1116,
+    "naked_count": 57,
+    "ml_performance": {
+        "naive_bayes_f1": 0.9411764705882353,
+        "svm_f1": 0.958204334365325
+    }
+}

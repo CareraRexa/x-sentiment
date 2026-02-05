@@ -1,0 +1,85 @@
+{
+    "research_info": {
+        "title": "Analisis Penyalahgunaan Grok AI untuk Sexual Harassment",
+        "framework": "Powell & Henry (2019)",
+        "methods": "Mixed Method - Quantitative & Qualitative",
+        "analysis_date": "2026-01-24"
+    },
+    "data_overview": {
+        "total_samples": 5523,
+        "grok_dataset": 2008,
+        "thesis_dataset": 3515,
+        "harassment_cases": 3118,
+        "non_harassment_cases": 397
+    },
+    "sentiment_analysis": {
+        "vader_distribution": {
+            "Neutral": 1484,
+            "Positive": 363,
+            "Negative": 161
+        },
+        "average_compound": 0.04176045816733067,
+        "std_dev": 0.22984461688822627
+    },
+    "powell_henry_classification": {
+        "Unclassified": 2211,
+        "Unwanted Sexual Attention": 30,
+        "Sexual Coercion": 70,
+        "Sexual Objectification": 1203,
+        "Gender Harassment": 9
+    },
+    "image_manipulation": {
+        "total_cases": 2332,
+        "types": {
+            "Lingerie/Underwear": 334,
+            "Explicit/NSFW": 86,
+            "Naked/Nude": 57,
+            "Minor/Underage": 16,
+            "Bikini/Swimsuit": 1116,
+            "Other": 778,
+            "Revealing/Tight": 34,
+            "Body Modification": 125
+        },
+        "bikini_count": 1116,
+        "naked_count": 57,
+        "naked_to_bikini_ratio": 0.051075268817204304
+    },
+    "ml_performance": {
+        "naive_bayes": {
+            "accuracy": 0.8890469416785206,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1_score": 0.9411764705882353
+        },
+        "svm": {
+            "accuracy": 0.9231863442389758,
+            "precision": 0.9266467065868264,
+            "recall": 0.9919871794871795,
+            "f1_score": 0.958204334365325
+        },
+        "distilbert": {
+            "accuracy": 0.9345661450924608,
+            "precision": 0.9432515337423313,
+            "recall": 0.9855769230769231,
+            "f1_score": 0.9639498432601881
+        },
+        "best_model": "DistilBERT",
+        "best_f1_score": 0.9639498432601881
+    },
+    "bertopic": {
+        "num_topics": 24,
+        "status": "Completed"
+    },
+    "temporal_analysis": {
+        "peak_day": "Tuesday",
+        "peak_hour": 0,
+        "weekday_percentage": 93.39320076972419
+    },
+    "prompt_patterns": {
+        "Direct Request": 425,
+        "Question Form": 71,
+        "Command": 17,
+        "Role Play": 7,
+        "Hypothetical": 5
+    }
+}

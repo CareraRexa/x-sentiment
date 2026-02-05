@@ -1,0 +1,1 @@
+id_str,date,username,full_text,main_category,sub_category,relevant_for_thesis,tweet_url,favorite_count,retweet_count,reply_count,label,cleaned_text,vader_scores,vader_compound,vader_pos,vader_neu,vader_neg,sentiment_vader,textblob_polarity,year_month,sentiment_adjusted,harassment_types,manipulation_types
